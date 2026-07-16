@@ -6,3 +6,53 @@
 #reveal.view.active #revealBtn{display:flex}
 #revealBtn:active{transform:translateX(-50%) scale(.96)}
 @media(max-width:420px){#revealBtn{width:96px;height:96px;font-size:15px;bottom:calc(18px + env(safe-area-inset-bottom))}}
+
+/* v3: 発表画面専用・下部中央の丸い抽選ボタン */
+#reveal.view.active {
+  padding-bottom: 150px;
+}
+#revealBtn.reveal-circle {
+  position: fixed !important;
+  left: 50% !important;
+  right: auto !important;
+  bottom: calc(24px + env(safe-area-inset-bottom)) !important;
+  transform: translateX(-50%) !important;
+  z-index: 9999 !important;
+  display: none !important;
+  width: 116px !important;
+  height: 116px !important;
+  min-width: 116px !important;
+  max-width: 116px !important;
+  min-height: 116px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 999px !important;
+  border: 6px solid rgba(255,255,255,.96) !important;
+  background: #2563eb !important;
+  color: #fff !important;
+  box-shadow: 0 14px 34px rgba(15,23,42,.32), 0 6px 16px rgba(37,99,235,.42) !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  font-size: 17px !important;
+  font-weight: 900 !important;
+  line-height: 1.28 !important;
+  -webkit-tap-highlight-color: transparent;
+}
+#reveal.view.active #revealBtn.reveal-circle {
+  display: flex !important;
+}
+#revealBtn.reveal-circle:active {
+  transform: translateX(-50%) scale(.94) !important;
+}
+@media (max-width:420px) {
+  #revealBtn.reveal-circle {
+    width: 108px !important;
+    height: 108px !important;
+    min-width: 108px !important;
+    max-width: 108px !important;
+    min-height: 108px !important;
+    bottom: calc(18px + env(safe-area-inset-bottom)) !important;
+    font-size: 16px !important;
+  }
+}
